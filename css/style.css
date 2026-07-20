@@ -78,6 +78,11 @@ section.tight{padding:50px 0;}
 .media-box{aspect-ratio:16/9;background:var(--fog);display:flex;align-items:center;justify-content:center;color:var(--graphite);font-size:12px;letter-spacing:3px;cursor:pointer;transition:.25s;}
 .media-box:hover{opacity:.85;}
 .media-box img{width:100%;height:100%;object-fit:cover;}
+.video-thumb{display:block;position:relative;overflow:hidden;background:#000;cursor:pointer;}
+.video-thumb img{width:100%;height:100%;object-fit:cover;transition:.4s;}
+.video-thumb:hover img{transform:scale(1.03);opacity:.85;}
+.video-thumb .pbtn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 8px 30px rgba(0,0,0,.4);transition:.3s;}
+.video-thumb:hover .pbtn{transform:translate(-50%,-50%) scale(1.08);}
 
 /* ---------- Cards ---------- */
 .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;}
@@ -87,6 +92,7 @@ section.tight{padding:50px 0;}
 .card .img{aspect-ratio:4/5;background:var(--fog);margin-bottom:18px;display:flex;align-items:center;justify-content:center;color:var(--graphite);font-size:11px;letter-spacing:2px;transition:.3s;}
 .card .img.wide{aspect-ratio:16/10;}
 .card:hover .img{transform:translateY(-4px);}
+.card .img img,.gal .ph img{width:100%;height:100%;object-fit:cover;}
 .card h3{font-size:17px;font-weight:600;}
 .card p{font-size:13px;color:var(--graphite);margin-top:4px;}
 
@@ -101,7 +107,8 @@ td.d{color:var(--graphite);font-size:13px;}
 /* ---------- Music rows ---------- */
 .music-row{display:flex;align-items:center;gap:22px;padding:18px 0;border-top:1px solid var(--fog);cursor:pointer;transition:.2s;}
 .music-row:hover{padding-left:10px;}
-.music-row .art{width:56px;height:56px;background:var(--fog);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--graphite);}
+.music-row .art{width:56px;height:56px;background:var(--fog);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--graphite);overflow:hidden;}
+.music-row .art img{width:100%;height:100%;object-fit:cover;}
 .music-row .t{flex:1;}
 .music-row .t h3{font-size:15px;font-weight:600;}
 .music-row .t p{font-size:12px;color:var(--graphite);margin-top:2px;}
