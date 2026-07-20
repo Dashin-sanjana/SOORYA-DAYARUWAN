@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — Soorya Dayaruwan</title>
+<meta name="description" content="Photo gallery, video gallery, and behind-the-scenes imagery of Soorya Dayaruwan.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="name" href="index.html">SOORYA DAYARUWAN</a>
+  <button class="menu-btn" aria-label="Menu">☰</button>
+  <div class="links">
+    <a href="about.html">About</a><a href="filmography.html">Filmography</a><a href="music.html">Music</a><a href="showreels.html">Showreels</a><a href="gallery.html">Gallery</a><a href="press.html">Press</a><a href="news.html">News</a><a href="contact.html">Contact</a>
+    <button class="theme-toggle" aria-label="Toggle theme">●</button>
+  </div>
+</nav>
+
+<h1 class="page">Gallery.</h1>
+<p class="standfirst">Portraits, production stills, stage photography, and behind the scenes.</p>
+
+<section class="reveal" style="padding-top:0;">
+  <div class="filter-tabs" data-target="#gal-grid">
+    <button class="on" data-filter="all">All</button>
+    <button data-filter="portrait">Portraits</button>
+    <button data-filter="still">Film Stills</button>
+    <button data-filter="stage">Stage</button>
+    <button data-filter="bts">Behind the Scenes</button>
+  </div>
+  <div class="gal" id="gal-grid">
+    <div class="ph" data-cat="portrait">PORTRAIT 01</div>
+    <div class="ph" data-cat="still">FILM STILL 01</div>
+    <div class="ph" data-cat="stage">STAGE 01</div>
+    <div class="ph" data-cat="bts">BTS 01</div>
+    <div class="ph" data-cat="portrait">PORTRAIT 02</div>
+    <div class="ph" data-cat="still">FILM STILL 02</div>
+    <div class="ph" data-cat="stage">STAGE 02</div>
+    <div class="ph" data-cat="portrait">PORTRAIT 03</div>
+    <div class="ph" data-cat="bts">BTS 02</div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="lbl">Video Gallery</div>
+  <div class="grid-2">
+    <a class="card" href="#"><div class="img wide">▶ VIDEO</div><h3>Concert Performance</h3><p>Live · Venue Name · 2025</p></a>
+    <a class="card" href="#"><div class="img wide">▶ VIDEO</div><h3>Behind the Scenes — Film Name</h3><p>Production diary · 2026</p></a>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="lbl">Press Photography</div>
+  <p style="font-size:15px;color:var(--graphite);line-height:1.8;max-width:560px;">Hi-resolution, print-ready photography for editorial use is available in the media kit. All images credited to their photographers.</p>
+  <p style="margin-top:20px;"><a class="arrow" href="contact.html#downloads">Download media kit <em>→</em></a></p>
+</section>
+
+<footer>
+  <span>© 2026 Soorya Dayaruwan · Represented by SD Management, Colombo</span>
+  <div><a href="contact.html#downloads">Media Kit</a><a href="press.html">Press</a><a href="contact.html">Booking</a></div>
+</footer>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
