@@ -92,7 +92,7 @@ section.tight{padding:50px 0;}
 .card .img{aspect-ratio:4/5;background:var(--fog);margin-bottom:18px;display:flex;align-items:center;justify-content:center;color:var(--graphite);font-size:11px;letter-spacing:2px;transition:.3s;}
 .card .img.wide{aspect-ratio:16/10;}
 .card:hover .img{transform:translateY(-4px);}
-.card .img img,.gal .ph img{width:100%;height:100%;object-fit:cover;}
+.card .img img,.gal .ph img{width:100%;height:100%;object-fit:cover;object-position:center;}
 .card h3{font-size:17px;font-weight:600;}
 .card p{font-size:13px;color:var(--graphite);margin-top:4px;}
 

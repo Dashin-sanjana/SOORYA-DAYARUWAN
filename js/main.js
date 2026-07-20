@@ -9,6 +9,11 @@
 })();
 
 document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('img[src*="img.youtube.com/vi/"]').forEach((image) => {
+    image.addEventListener('error', () => {
+      if (image.src.includes('/maxresdefault.jpg')) image.src = image.src.replace('/maxresdefault.jpg', '/hqdefault.jpg');
+    }, { once: true });
+  });
   // Theme toggle
   const toggle = document.querySelector('.theme-toggle');
   const setIcon = () => {
